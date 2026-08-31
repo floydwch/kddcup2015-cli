@@ -1,3 +1,5 @@
+
+
 # KDDCup2015-CLI
 An unofficial command line tool for KDD Cup 2015.
 
@@ -25,7 +27,7 @@ $ kdd download -u `username` -p `password`
 ```
 
 ### Rank
-To watch currant rank(default top10) from https://www.kddcup2015.com/submission-rank.html.
+To watch current rank(default top10) from https://www.kddcup2015.com/submission-rank.html.
 
 ```
 $ kdd rank
